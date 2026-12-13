@@ -1,16 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://inputweave.ctsite.cc/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://inputweave.ctsite.cc/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://inputweave.ctsite.cc/zh-Hant/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://inputweave.ctsite.cc/"/>
+    <video:video>
+      <video:thumbnail_loc>https://inputweave.ctsite.cc/assets/video/inputweave-promo.jpg</video:thumbnail_loc>
+      <video:title>InputWeave in 30 seconds</video:title>
+      <video:description>One keyboard and mouse for a Mac, a Windows PC and a Linux computer: the pointer crosses the edges of their screens, copied text and dragged files follow it, and Settings shows the computers as they sit on the desk. InputWeave is free and open source.</video:description>
+      <video:content_loc>https://inputweave.ctsite.cc/assets/video/inputweave-promo.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-13</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://inputweave.ctsite.cc/zh-Hant/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://inputweave.ctsite.cc/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://inputweave.ctsite.cc/zh-Hant/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://inputweave.ctsite.cc/"/>
+    <video:video>
+      <video:thumbnail_loc>https://inputweave.ctsite.cc/assets/video/inputweave-promo.jpg</video:thumbnail_loc>
+      <video:title>30 秒看懂 InputWeave</video:title>
+      <video:description>一組鍵盤滑鼠控制 Mac、Windows 與 Linux 三台電腦：游標穿過螢幕邊緣，複製的文字和拖曳的檔案跟著過去，設定裡依電腦在桌上的位置排好。InputWeave 免費開源。</video:description>
+      <video:content_loc>https://inputweave.ctsite.cc/assets/video/inputweave-promo.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-13</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://inputweave.ctsite.cc/license</loc>

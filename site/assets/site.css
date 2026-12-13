@@ -163,6 +163,11 @@ code { font-family: var(--mono); font-size: 0.86em }
 .shots figcaption { font-size: 14px; color: var(--muted) }
 @media (max-width: 760px) { .shots { grid-template-columns: minmax(0, 1fr) } }
 
+/* Video */
+.film { margin: 34px 0 0; display: flex; flex-direction: column; gap: 10px }
+.film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--edge); border-radius: 12px; background: var(--tile) }
+.film figcaption { font-size: 14px; color: var(--muted) }
+
 /* Steps: a real sequence, so numbered */
 .steps { list-style: none; padding: 0; margin: 34px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; counter-reset: step }
 .steps li { counter-increment: step; display: flex; flex-direction: column; gap: 10px; min-width: 0 }

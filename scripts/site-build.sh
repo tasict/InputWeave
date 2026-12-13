@@ -142,7 +142,7 @@ class Page(html.parser.HTMLParser):
                 self.ids.add(v)
             if v is None:
                 continue
-            if k in ("href", "src") and not (tag == "link" and dict(attrs).get("rel") in ("canonical", "alternate")):
+            if k in ("href", "src", "poster") and not (tag == "link" and dict(attrs).get("rel") in ("canonical", "alternate")):
                 self.refs.append((k, v))
             elif k == "srcset":
                 for item in v.split(","):
@@ -181,7 +181,7 @@ for rel, (text, p) in pages.items():
             if frag not in ids:
                 problems.append(f"{rel}: {url} names no element in {target}")
 
-    attr_re = re.compile(r"""(\s(?:href|src|srcset)=")([^"]*)(")""")
+    attr_re = re.compile(r"""(\s(?:href|src|srcset|poster)=")([^"]*)(")""")
 
     def page_sub(m):
         value = m.group(2)
